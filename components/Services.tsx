@@ -78,7 +78,7 @@ export default function Services() {
                     </h2>
                     <p className="text-xl text-gray-600 dark:text-primary-200 max-w-2xl mx-auto">
                         Comprehensive corporate training solutions designed to elevate your
-                        team's skills and drive organizational success.
+                        team&apos;s skills and drive organizational success.
                     </p>
                 </motion.div>
 

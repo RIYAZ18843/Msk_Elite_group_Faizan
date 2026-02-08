@@ -63,7 +63,7 @@ export default function About() {
                         <p className="text-lg text-gray-600 dark:text-primary-200 mb-8 leading-relaxed">
                             We specialize in delivering comprehensive training programs that
                             combine industry expertise with practical application, ensuring
-                            your team gains the skills needed to excel in today's competitive
+                            your team gains the skills needed to excel in today&apos;s competitive
                             business landscape.
                         </p>
 
